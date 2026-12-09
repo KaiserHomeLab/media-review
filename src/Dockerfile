@@ -7,7 +7,7 @@
 # Build from the top of the repo (it needs LICENSE from there): docker build -f src/Dockerfile .
 
 # Pinned to an exact build (the digest), the same one Media Ops uses.
-FROM ghcr.io/linuxserver/baseimage-alpine:3.24@sha256:f68ac194f40cfe528e5e9549a22623bf4effbfaf93fad834909d2d6c2abd3096
+FROM ghcr.io/linuxserver/baseimage-alpine:3.25@sha256:76d42714c745a8f4c6592ca6f714bb82978488f57801219d264ff060b2a137c7
 
 # set version label
 ARG BUILD_DATE
